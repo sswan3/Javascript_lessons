@@ -5,5 +5,16 @@ myHeading.textContent = "Hello world from runner.js! This is the homepage for ja
 
 const another_heading = document.querySelector("h2");
 // Update the text content of the <h2>
-another_heading.textContent = "File connected to runner.js";
+
+
+function execute_code() {
+    //alert("button works!");
+    const textareaElement = document.getElementById("story"); //get textarea 
+    const read_text = textareaElement.value; //read the text area
+    const result = Function(read_text);
+    console.log(result());
+};
+
+let button = document.querySelector("#actionButton");
+button.addEventListener("click", execute_code);
 
