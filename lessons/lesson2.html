@@ -7,10 +7,61 @@
     <link href="../styles/style.css" rel="stylesheet" />
     <script defer src="../scripts/runner.js"></script>
   </head>
-  <body>
-    <h1>Lesson 2</h1>
-    <p> This is the second javascript lesson</p>
-    <h2> Second header </h2>
+  <body class = "sansserif">
+    <h1>Lesson 2: Loops</h1>
+    <p> This is the second javascript lesson! Our next lesson will focus on 
+      iterating through code muliple times using different types of loops. We will focus on:
+    </p> 
+    <ul>
+      <li>for loops</li>
+      <li>while loops</li>
+      <li>do while loops</li>
+    </ul>
+    <p>Here's how to use a for loop: </p>
+    <div class="code">
+      for (let i = 0; i < 3; i++) { // shows 0, then 1, then 2 <br>
+        console.log(i); <br>
+      } <br>
+    </div>
+    <p>Here, the for loop declares a variable i. It evaluates whether i is less than 3. It prints i and then increments i up by 1.</p>
+    <p>The for loop is really good to use when you know how many times something is gonna be iterated. But what if you don't know 
+      how many times something is gonna be iterated? That is what the while loop is very good for!
+    </p>
+    <div class = "code"> 
+      let i = 0; <br>
+      while (i < 3) { // shows 0, then 1, then 2 <br>
+      console.log(i); <br>
+      i++; <br>
+      } </div>
+    <p>The loop declares and initializes i first. Then, it evaluates whether i is less than 3. If it is, it prints i 
+      and then increments i up by 1. Unlike the for loop, the while loop keeps going until the condition is false. The for loop
+      iterates a certain number of times over a defined collection in contrast.
+    </p>
+    <br>
+    <p>The last loop is the do while loop. This loop is preferable when you want the body of the loop to execute at least once regardless
+      of if the condition is true or false.
+    </p>
+    <div class = "code"> 
+      let i = 0;
+      do {
+        console.log(i)
+        i++;
+      } while (i < 3);
+    </div>
+    <p>The loop will print 0 before evaluating whether its less than 3. Then it will be incremented and then evaluated.</p>
+    <p>Next up is some more practice! Try to write a for loop that prints hello 5 times!</p>
+
+    <label for="story">Code in the box below!</label>
+    <br>
+    <textarea id="story" name="story" rows="10" cols="33">
+    </textarea>
+    <input id="actionButton" type="button" value="Run"/>
+    <pre id="output"></pre>
+    <br>
+    <a href="lesson3.html">
+      Lesson 3
+    </a>
+    <br>
     <a href="../index.html">
         Back to home
     </a>

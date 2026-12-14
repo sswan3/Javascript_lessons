@@ -7,10 +7,72 @@
     <link href="../styles/style.css" rel="stylesheet" />
     <script defer src="../scripts/runner.js"></script>
   </head>
-  <body>
-    <h1>Lesson 3</h1>
-    <p> This is the third javascript lesson</p>
-    <h2> Second header </h2>
+  <body class = "sansserif">
+    <h1>Lesson 3: Functions</h1>
+    <p> This is the third javascript lesson! Our next lesson will focus on 
+      functions. A function is a reusable block of code to perform a single task.
+      We will go over these topics:
+    </p> 
+    <ul>
+      <li>function declaration</li>
+      <li>local and outer variables</li>
+      <li>parameters</li>
+      <li>returning a value</li>
+      <li>naming a function</li>
+    </ul>
+    <p>Here's how to declare a function </p>
+    <div class="code">
+      function name(parameter1, parameter2, ... parameterN) { <br>
+        // body <br>
+      }
+    </div>
+    <p>Here, a function always begins with the word "function." Then the name of the function. In this case, its name. </p>
+    <p> The parameters are passed in to be used in the code body.
+    </p>
+    <div class = "code"> 
+      function showMessage() { <br>
+      let message = "Hello, I'm JavaScript!"; // local variable <br>
+      console.log(message); <br>
+      } <br>
+      showMessage(); // Hello, I'm JavaScript! <br>
+      console.log(message); // <-- Error! The variable is local to the function <br>
+    </div>
+    <p>It is also important to understand the scope of variables declared in functions.
+      Variables declared inside a function are not accessible outside the function.
+    </p>
+    <br>
+    <p>Values passed into a function as a parameter are called arguments
+    </p>
+    <div class = "code"> 
+      function multiply(num1, num2) { <br>
+        let product = num1 * num2; <br>
+        console.log(product); <br>
+      } <br>
+      let a = 2; <br>
+      let b = 3; <br>
+      multiply(a, b); <br>
+    </div>
+    <p>The loop will print 0 before evaluating whether its less than 3. Then it will be incremented and then evaluated.</p>
+    <p>Functions can also return values. One method to see this happen, is calling the function 
+      and saving it in a variable to see the returned value.</p>
+    <div class = "code"> 
+      function difference(num1, num2) { <br>
+        let diff = num1 - num2; <br>
+        return diff; <br>
+      } <br>
+      let a = 6 <br>
+      let b = 1 <br>
+      let result = difference(a, b) <br>
+      console.log(result) <br>
+    </div>
+    <p>Now its time to practice! Write a function that compares two numbers. It takes the larger one and returns it.</p>
+    <label for="story">Code in the box below!</label>
+    <br>
+    <textarea id="story" name="story" rows="10" cols="33">
+    </textarea>
+    <input id="actionButton" type="button" value="Run"/>
+    <pre id="output"></pre>
+    <br>
     <a href="../index.html">
         Back to home
     </a>

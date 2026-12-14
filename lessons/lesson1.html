@@ -7,10 +7,112 @@
     <link href="../styles/style.css" rel="stylesheet" />
     <script defer src="../scripts/runner.js"></script>
   </head>
-  <body>
-    <h1>Lesson 1</h1>
-    <p> This is the first javascript lesson</p>
-    <h2> Second header </h2>
+  <body class = "sansserif">
+    <h1>Lesson 1: Variables and if/else statements</h1>
+    <p> This is the first javascript lesson! First, lets start with the basics.
+        Variables are used to store data. We can store strings, numbers, and many more in variables!
+        To declare a variable we either use let or const.
+    </p> 
+    <ul>
+      <li>let allows variables to be reassigned later</li>
+      <li>Variables using const cannot be reassigned later</li>
+      <li>There are many different types of variables you can make too</li>
+    </ul>
+    <p>Here's how to use them: </p>
+    <div class="code">let message = "hello";
+      <br>
+      const num = 6;
+      <br>
+    </div>
+    <p>Here, the = sign is used to assign a value to the variable. Message now holds "hello". The same holds 
+        true for num. The next step is printing a variable to see in the console. To achieve, this write:</p>
+    <div class = "code"> 
+          console.log(message); 
+    </div>
+    <p>Then, "hello" will display in the console.</p>
+    <br>
+    <p>Here is how to declare different types of variables: </p>
+    <div class = "code">
+      let message = "hello"; <br>
+      let my_num = 2; <br>
+      let my_boolean = false; <br>
+      let my_array = [1,34,"five", 2]; // This is an array. An array is an ordered list of items. <br>
+    </div>
+    <p> Next up is the if statement. It is used to make decisions. It runs a block of code only when a condition is true</p> 
+    <ul>
+      <li>There is an if statement</li>
+      <li>There is if/else</li>
+      <li>There is if/elseif/else</li>
+      <li>And there is a switch statement</li>
+    </ul>
+    <p>Here's how to write an if statement:</p>
+    <div class="code">if (2 > 1) { <br>
+        console.log("2 greater than 1")};
+      <br>
+    </div>
+    <p>As you can see, since 2 is greater than 1, the code inside the curly braces is executed. If 2 was a different number like 0, it would not execute the block</p>
+    <p>Next, is the if/else</p>
+    <div class = "code"> 
+        let zero = 0 <br>
+        if (zero >= 1) { <br>
+        console.log("zero greater than 1");
+        } <br>
+        else {
+          console.log("zero less than 1");
+        }
+    </div>
+    <p>Here, the else condition is executed. The if statement was evaluated as false. Zero is not greater than or equal to 1. The else was then evaluated as true.</p>  
+    <p>Then, next type to learn is the if/elseif/else statement.</p>
+    <div class = "code"> let num = 1 <br>
+        if (num > 1) { <br>
+        console.log("num greater than 1");
+        } <br>
+        else if (num < 1) {
+          console.log("num is less than 1");
+        }
+        else {
+          console.log("They are equal");
+        }
+    </div>
+    <p>Here, the last else statement is executed: else. Use if/elseif/else when you have more than one other codition to explore.</p>
+    <p>Finally, lets practice! Write a program that has a variable called age that equals 17. If the person is greater than or equal to 18, they an adult.
+      If they are less than 18, they are a child. 
+    </p>
+
+    <label for="story">Code in the box below!</label>
+    <br>
+    <textarea id="story" name="story" rows="10" cols="33">
+    </textarea>
+    <input id="actionButton" type="button" value="Run"/>
+    <pre id="output"></pre>
+    <br>
+    <p>The last kind we will cover is switch statements! They are similar to if/elseif/else statements</p>
+    <div class="code">
+      const fruit = "Apples"; <br>
+      switch (fruit) { <br>
+        case "Oranges": <br>
+          console.log("Oranges are $0.59 a pound."); <br>
+          break; <br>
+        case "Apples": <br>
+          console.log("Apples are $0.32 a pound."); <br>
+          break; <br>
+        case "Mangoes": <br>
+        case "Papayas": <br>
+          // Multiple cases can share the same code block <br>
+          console.log("Mangoes and papayas are $2.79 a pound."); <br>
+          break; <br>
+        default: <br>
+          console.log(`Sorry, we are out of ${fruit}.`); <br>
+      } <br>
+      <p>This is the switch statement. The fruit is Apples. It looks through each case. Fruit does not equal oranges. Fruit 
+        does equal Apples. It prints the log message and breaks out of the switch statement. If the fruit matches none of the 
+        cases, it goes to the default case at the bottom.
+      </p>
+    </div>
+    <a href="lesson2.html">
+      Lesson 2
+    </a>
+    <br>
     <a href="../index.html">
         Back to home
     </a>

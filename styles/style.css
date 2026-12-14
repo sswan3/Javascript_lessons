@@ -1,7 +1,16 @@
-p {
-  color: green;
-}
+.sansserif {
+  font-family: "Verdana", "Helvetica", "Arial", sans-serif;
+  background-color: rgba(161, 90, 134, 0.5);
 
+}
 h1 {
     color: purple
+}
+
+.code {
+    background-color: rgba(203, 72, 72, 0.5);
+}
+
+#story {
+  border: 5px solid rebeccapurple;
 }
