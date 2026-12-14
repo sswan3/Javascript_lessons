@@ -9,8 +9,8 @@ A small website that teaches the basics of JavaScript. It has a homepage and thr
 | Lesson | Topics |
 | --- | --- |
 | Lesson 1 | Variables (`let`, `const`), data types, `console.log`, `if` / `else if` / `else`, `switch` |
-| Lesson 2 | (add topic) |
-| Lesson 3 | (add topic) |
+| Lesson 2 | loops |
+| Lesson 3 | functions |
 
 Each lesson ends with a short practice exercise to try in the code runner.
 
